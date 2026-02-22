@@ -1,7 +1,5 @@
 # LifeAI- Multiple Disease Predictor Software
 
-# DETAILED PROJECT DESCRIPTION WITH SOFTWARE DETAILS AND WORKING DETAILS:
-https://docs.google.com/document/d/11l5T2HWUnI92e8AJZ6Fu08XlQhAhGgQqzfUmcS4_2kc/edit?usp=sharing
 
 ## Abstract
 
